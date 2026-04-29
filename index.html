@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cek Persentase ❤️</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff4e50, #fc913a);
+  text-align: center;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  margin-top: 100px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin: 5px;
+  width: 120px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  color: #ff4e50;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #ffe0e0;
+}
+
+.hasil {
+  margin-top: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Cek Kecocokan ❤️</h1>
+
+  <input type="text" id="nama1" placeholder="Nama kamu">
+  ❤️
+  <input type="text" id="nama2" placeholder="Nama dia">
+
+  <br>
+  <button onclick="hitung()">Cek Sekarang</button>
+
+  <div class="hasil" id="hasil"></div>
+</div>
+
+<script>
+function hitung() {
+  let nama1 = document.getElementById("nama1").value;
+  let nama2 = document.getElementById("nama2").value;
+
+  if(nama1 === "" || nama2 === "") {
+    document.getElementById("hasil").innerHTML = "Isi dua nama dulu!";
+    return;
+  }
+
+  let persen = Math.floor(Math.random() * 100) + 1;
+
+  document.getElementById("hasil").innerHTML =
+    nama1 + " ❤️ " + nama2 + "<br>" + persen + "% cocok!";
+}
+</script>
+
+</body>
+</html>
